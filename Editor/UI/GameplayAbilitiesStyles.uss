@@ -1,0 +1,112 @@
+.ga-root {
+    flex-grow: 1;
+    padding: 8px;
+}
+
+.ga-header {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    padding-bottom: 6px;
+    border-bottom-width: 1px;
+    border-bottom-color: rgba(128, 128, 128, 0.35);
+}
+
+.ga-title {
+    font-size: 14px;
+    -unity-font-style: bold;
+}
+
+.ga-tab-bar {
+    flex-direction: row;
+}
+
+.ga-tab-btn {
+    margin-left: 4px;
+    padding-left: 10px;
+    padding-right: 10px;
+    height: 24px;
+}
+
+.ga-tab-btn--active {
+    background-color: #2f6fb0;
+    color: #ffffff;
+}
+
+.ga-section {
+    background-color: rgba(128, 128, 128, 0.08);
+    border-width: 1px;
+    border-color: rgba(128, 128, 128, 0.25);
+    border-radius: 4px;
+    padding: 8px;
+    margin-bottom: 8px;
+}
+
+.ga-section-title {
+    -unity-font-style: bold;
+    font-size: 12px;
+    margin-bottom: 6px;
+}
+
+.ga-row {
+    flex-direction: row;
+    align-items: center;
+    margin-bottom: 4px;
+}
+
+.ga-pill-container {
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.ga-pill {
+    background-color: rgba(47, 111, 176, 0.22);
+    border-width: 1px;
+    border-color: rgba(47, 111, 176, 0.65);
+    border-radius: 10px;
+    padding: 2px 8px;
+    margin-right: 4px;
+    margin-bottom: 4px;
+    font-size: 11px;
+}
+
+.ga-pill--predicted {
+    background-color: rgba(218, 165, 32, 0.22);
+    border-color: rgba(218, 165, 32, 0.8);
+}
+
+.ga-pill--blocked {
+    background-color: rgba(200, 65, 65, 0.2);
+    border-color: rgba(200, 65, 65, 0.7);
+}
+
+.ga-bar-bg {
+    flex-grow: 1;
+    height: 16px;
+    background-color: rgba(0, 0, 0, 0.28);
+    border-radius: 3px;
+    overflow: hidden;
+    margin-left: 6px;
+    margin-right: 6px;
+}
+
+.ga-bar-fill {
+    height: 100%;
+    background-color: #3a8ee6;
+}
+
+.ga-mono {
+    font-size: 11px;
+    -unity-font-style: normal;
+}
+
+.ga-status-ok {
+    color: #5cb85c;
+    -unity-font-style: bold;
+}
+
+.ga-status-fail {
+    color: #d9534f;
+    -unity-font-style: bold;
+}

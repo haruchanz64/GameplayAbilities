@@ -1,0 +1,31 @@
+{
+  "name": "com.haruchanz64.gameplay-abilities",
+  "version": "1.0.0",
+  "displayName": "GameplayAbilities",
+  "description": "Zero-dependency Gameplay Ability System (GAS-lite) for Unity with hierarchical Gameplay Tags, data-driven Attributes, Effects, tick-driven Abilities, deterministic snapshots, and prediction/rollback hooks.",
+  "unity": "6000.0",
+  "license": "MIT",
+  "keywords": [
+    "gameplay-ability-system",
+    "gas",
+    "gameplay-tags",
+    "attributes",
+    "effects",
+    "abilities",
+    "prediction",
+    "rollback",
+    "ui-toolkit",
+    "unity-tool"
+  ],
+  "author": {
+    "name": "haruchanz64",
+    "url": "https://haruchanz64.github.io"
+  },
+  "samples": [
+    {
+      "displayName": "Sample",
+      "description": "Playable Arena GameplayAbilitiesSample.unity with Fireball/Burn DoT, Arcane Shield, Blink Dash, Shockwave Stun cancel, live HUD, and misprediction rollback demo.",
+      "path": "Samples~/Sample"
+    }
+  ]
+}

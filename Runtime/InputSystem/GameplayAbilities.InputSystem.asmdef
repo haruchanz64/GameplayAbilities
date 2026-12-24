@@ -1,0 +1,25 @@
+{
+  "name": "GameplayAbilities.InputSystem",
+  "rootNamespace": "GameplayAbilities.InputSystemBridge",
+  "references": [
+    "GameplayAbilities.Runtime",
+    "Unity.InputSystem"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [
+    "GAMEPLAY_ABILITIES_INPUT_SYSTEM"
+  ],
+  "versionDefines": [
+    {
+      "name": "com.unity.inputsystem",
+      "expression": "1.0.0",
+      "define": "GAMEPLAY_ABILITIES_INPUT_SYSTEM"
+    }
+  ],
+  "noEngineReferences": false
+}
